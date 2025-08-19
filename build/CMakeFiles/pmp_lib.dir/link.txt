@@ -1,0 +1,2 @@
+/usr/bin/ar qc libpmp_lib.a CMakeFiles/pmp_lib.dir/src/crypto.cpp.o CMakeFiles/pmp_lib.dir/src/storage.cpp.o CMakeFiles/pmp_lib.dir/src/cli.cpp.o
+/usr/bin/ranlib libpmp_lib.a

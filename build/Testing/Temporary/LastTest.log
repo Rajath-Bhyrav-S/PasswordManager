@@ -1,0 +1,35 @@
+Start testing: Aug 17 06:40 UTC
+----------------------------------------------------------
+1/2 Testing: test_crypto
+1/2 Test: test_crypto
+Command: "/home/rajath/pswdManagerpro/build/test_crypto"
+Directory: /home/rajath/pswdManagerpro/build
+"test_crypto" start time: Aug 17 06:40 UTC
+Output:
+----------------------------------------------------------
+test_crypto passed
+<end of output>
+Test time =   0.18 sec
+----------------------------------------------------------
+Test Passed.
+"test_crypto" end time: Aug 17 06:43 UTC
+"test_crypto" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: test_storage
+2/2 Test: test_storage
+Command: "/home/rajath/pswdManagerpro/build/test_storage"
+Directory: /home/rajath/pswdManagerpro/build
+"test_storage" start time: Aug 17 06:43 UTC
+Output:
+----------------------------------------------------------
+test_storage passed
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"test_storage" end time: Aug 17 06:40 UTC
+"test_storage" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Aug 17 06:40 UTC
